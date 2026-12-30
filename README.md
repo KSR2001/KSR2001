@@ -1,4 +1,4 @@
-# Hi, I'm Kuldeep Singh 👋
+# Hi, I'm Kuldeep Singh 
 
 ### Cybersecurity & AI | IAM & Cloud | ICS/OT Security | IoT & Geospatial Data Science | Aerospace
 
